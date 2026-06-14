@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Halcón Saludable | CBT Steve Jobs · IMC, Actividad Física y Dietas</title>
+    <meta name="description"
+        content="Información completa sobre alimentación consciente, calculadora de IMC, rutinas de ejercicio, planes de dieta personalizados y recursos de bienestar integral.">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo-group">
+            <img src="https://cdn-icons-png.freepik.com/256/3534/3534334.png?semt=ais_white_label" alt="Imagen Logo Halcón"
+                class="halcon-img">
+            <div class="logo">Halcón Saludable <span>| CBT Steve Jobs</span></div>
+        </div>
+        <button class="menu-toggle-btn" id="menuToggleBtn">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </button>
+    </header>
+
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h3>Navegación</h3>
+            <button class="close-sidebar" id="closeSidebarBtn">X</button>
+        </div>
+        <div class="sidebar-nav">
+            <button class="sidebar-tab-button active" data-tab="inicio">Inicio</button>
+            <button class="sidebar-tab-button" data-tab="imc">Calculadora IMC</button>
+            <button class="sidebar-tab-button" data-tab="actividad">Actividades fisicas</button>
+            <button class="sidebar-tab-button" data-tab="dietas">Dietas</button>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <section class="hero">
+        <h1 id="hero-title">Halcón Saludable</h1>
+        <p id="hero-subtitle">Comprende la importancia de los hábitos saludables, calcula tu IMC y encuentra rutinas de
+            ejercicio y dietas adaptadas a tu condición.</p>
+    </section>
+
+    <div class="container">
+
+        <div id="inicio" class="tab-page active-page">
+            <div class="content-block">
+                <h2>¿Por qué la alimentación y el ejercicio son pilares vitales?</h2>
+                <div class="grid-imagenes">
+                    <div class="img-info">
+                        <img src="https://wwflac.awsassets.panda.org/img/original/mid_288736.png" alt="alimentos saludables">
+                        <p>Diversidad alimentaria</p>
+                    </div>
+                    <div class="img-info">
+                        <img src="https://www.fem.es/wp-content/uploads/2022/09/consejos_ejercicio_fisico.jpg" alt="ejercicio físico">
+                        <p>Actividad física regular</p>
+                    </div>
+                    <div class="img-info">
+                        <img src="https://storage.googleapis.com/www-saludiario-com/wp-content/uploads/2023/08/8e35f3c3-bienestar-integral.jpg" alt="bienestar integral">
+                        <p>Bienestar integral</p>
+                    </div>
+                </div>
+                <p>La combinación de una alimentación consciente y la actividad física regular es la base para prevenir
+                    enfermedades crónicas, mantener un peso saludable y mejorar la calidad de vida. En las últimas
+                    décadas, el sedentarismo y los ultraprocesados han disparado los índices de obesidad, diabetes tipo 2
+                    y enfermedades cardiovasculares en todo el mundo. Según la Organización Mundial de la Salud (OMS), la
+                    inactividad física es el cuarto factor de riesgo de mortalidad global, responsable del 6% de las
+                    muertes anuales.</p>
+                <p>Adoptar hábitos saludables no solo transforma el cuerpo, sino también la mente: mejora el estado de
+                    ánimo, reduce el estrés, incrementa la concentración y fortalece el sistema inmunológico. La clave
+                    está en la constancia, no en la perfección. Pequeños cambios diarios generan resultados
+                    extraordinarios a largo plazo.</p>
+
+                
+                <div class="stats-row">
+                    <div class="stat-card">
+                        <div class="stat-number">150</div>
+                        <div class="stat-label">Min/semana recomendados (OMS)</div>
+                        <div class="stat-bar"><div class="stat-bar-fill" style="width:75%"></div></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">5</div>
+                        <div class="stat-label">Porciones de fruta/verdura al dia</div>
+                        <div class="stat-bar"><div class="stat-bar-fill" style="width:60%"></div></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">2L</div>
+                        <div class="stat-label">Agua diaria recomendada</div>
+                        <div class="stat-bar"><div class="stat-bar-fill" style="width:80%"></div></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">7-9h</div>
+                        <div class="stat-label">Sueño optimo por noche</div>
+                        <div class="stat-bar"><div class="stat-bar-fill" style="width:70%"></div></div>
+                    </div>
+                </div>
+
+                <div class="infographic-box">
+                    <img src="./infografia.jpeg" alt="">
+                </div>
+                <div class="infographic-box">
+                    <h3>Beneficios respaldados por la ciencia</h3>
+                    <p>Numerosos estudios publicados en revistas como <em>The Lancet</em>, <em>JAMA</em> y <em>British
+                        Medical Journal</em> confirman que un estilo de vida activo y una alimentación equilibrada
+                        reducen hasta un 35% el riesgo de enfermedades cardiovasculares, disminuyen la incidencia de
+                        diabetes tipo 2 en un 58% y mejoran significativamente la salud mental. La dieta mediterránea,
+                        rica en frutas, verduras, legumbres, pescado y aceite de oliva, ha sido reconocida por la UNESCO
+                        como Patrimonio Cultural Inmaterial de la Humanidad precisamente por sus beneficios demostrados
+                        para la salud.</p>
+                </div>
+
+                <div class="tip-list">
+                    <span class="badge">Recomendación OMS</span> Al menos 150 minutos semanales de actividad física
+                    moderada y una dieta basada en alimentos reales, limitando azúcares libres a menos del 10% de la
+                    ingesta calórica total.
+                </div>
+
+                <div class="exercise-img-row">
+                    <div class="exercise-img">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=200&h=140&fit=crop" alt="estiramiento">
+                        <p>Movilidad y flexibilidad</p>
+                    </div>
+                    <div class="exercise-img">
+                        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=200&h=140&fit=crop" alt="yoga">
+                        <p>Conexión mente-cuerpo</p>
+                    </div>
+                    <div class="exercise-img">
+                        <img src="https://media.glamour.mx/photos/67d9f8e8452e1c4963fc7a7b/4:3/w_2668,h_2001,c_limit/ejercicios-de-cardio-de-bajo-impacto.jpg" alt="ciclismo">
+                        <p>Cardio de bajo impacto</p>
+                    </div>
+                    <div class="exercise-img">
+                        <img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?w=200&h=140&fit=crop" alt="pesas">
+                        <p>Fortalecimiento muscular</p>
+                    </div>
+                </div>
+            </div>
+
+            <section class="video-section">
+                <div class="video-header">
+                    <h2>Importancia del movimiento y la nutricion</h2>
+                </div>
+                <a href="https://youtu.be/RpLkktOIblY?si=spKRX5Gqpv_Jrx6V" target="_blank" class="video-thumbnail">
+                    <img src="https://img.youtube.com/vi/RpLkktOIblY/maxresdefault.jpg" alt="Video documental"
+                        onerror="this.src='https://img.youtube.com/vi/RpLkktOIblY/hqdefault.jpg'">
+                    <div class="play-overlay">
+                        <div class="play-button"></div>
+                    </div>
+                </a>
+                <div class="video-description">
+                    <p>Documental educativo sobre cómo la alimentación y el ejercicio transforman tu salud. Conoce
+                        historias reales de personas que cambiaron su vida adoptando hábitos saludables y descubre los
+                        mecanismos científicos detrás de cada transformación.</p>
+                    <a href="https://youtu.be/RpLkktOIblY?si=spKRX5Gqpv_Jrx6V" target="_blank"
+                        style="background:var(--navy-mid); color:white; padding:8px 18px; border-radius:40px; text-decoration:none; display:inline-block; margin-top:0.5rem;">Ver
+                        en YouTube</a>
+                </div>
+            </section>
+        </div>
+
+        <div id="actividad" class="tab-page">
+            <div class="content-block">
+                <h2>Rutinas detalladas de actividad fisica por IMC</h2>
+                <p>Planes de entrenamiento específicos para cada categoría de peso. Cada rutina incluye frecuencia, tipo
+                    de ejercicio, duración y recomendaciones de seguridad. Recuerda siempre consultar con un profesional
+                    de la salud antes de iniciar cualquier programa de ejercicio.</p>
+
+                <div class="stats-row">
+                    <div class="stat-card">
+                        <div class="stat-number">3-5</div>
+                        <div class="stat-label">Dias de entreno por semana</div>
+                        <div class="stat-bar"><div class="stat-bar-fill" style="width:70%"></div></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">30-50</div>
+                        <div class="stat-label">Minutos por sesion</div>
+                        <div class="stat-bar"><div class="stat-bar-fill" style="width:60%"></div></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Adaptado a tu IMC</div>
+                        <div class="stat-bar"><div class="stat-bar-fill" style="width:100%"></div></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">Seguro</div>
+                        <div class="stat-label">Bajo supervision profesional</div>
+                        <div class="stat-bar"><div class="stat-bar-fill" style="width:95%"></div></div>
+                    </div>
+                </div>
+
+                <div class="exercise-img-row">
+                    <div class="exercise-img">
+                        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=200&h=140&fit=crop" alt="fuerza">
+                        <p>Entrenamiento de fuerza</p>
+                    </div>
+                    <div class="exercise-img">
+                        <img src="https://www.seguridad-laboral.es/wp-content/uploads/sites/6/2020/07/fitness-acuatico-1-900x600.png" alt="natación">
+                        <p>Ejercicio acuático</p>
+                    </div>
+                    <div class="exercise-img">
+                        <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=200&h=140&fit=crop" alt="caminata">
+                        <p>Caminata y aire libre</p>
+                    </div>
+                    <div class="exercise-img">
+                        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=200&h=140&fit=crop" alt="yoga">
+                        <p>Yoga y flexibilidad</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <h3> Bajo peso (IMC &lt; 18.5)</h3>
+                    <p><strong>Objetivo:</strong> Ganar masa muscular. Priorizar ejercicios de resistencia y evitar el
+                        cardio excesivo que pueda consumir las calorías necesarias para la construcción de tejido. La
+                        combinación de entrenamiento de fuerza con una dieta hipercalórica es la estrategia más efectiva.
+                    </p>
+                    <h4>Rutina semanal (3-4 días)</h4>
+                    <div class="meal-plan">
+                        <div class="routine-images">
+                            <div class="routine-img-item">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThyEHyuehclBlGG0KNJSRHpLmcQeULpvfkfw&s" alt="entrenamiento de fuerza">
+                                <span>Press banca</span>
+                            </div>
+                            <div class="routine-img-item">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8_j3IBH96-lsu7ZNhrClaDFoQq93oiMHsEA&s" alt="sentadillas">
+                                <span>Sentadillas</span>
+                            </div>
+                            <div class="routine-img-item">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDS33Wkqb_ZZfGcac-Ypau2sUxXzWMXoR9AA&s" alt="dominadas">
+                                <span>Dominadas</span>
+                            </div>
+                            <div class="routine-img-item">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbcFvHf1ZJpIQazoNT-fdAWANmK6kJ_Id88g&s" alt="yoga">
+                                <span>Yoga y core</span>
+                            </div>
+                        </div>
+                        <ul class="info-list">
+                            <li><strong>Día 1 – Fuerza superior:</strong> Press banca con mancuernas (3×10), fondos
+                                asistidos (3×8), curl de bíceps (3×12), press militar (3×10). Descanso: 90 seg entre
+                                series.</li>
+                            <li><strong>Día 2 – Fuerza inferior:</strong> Sentadillas con peso corporal (3×12), peso
+                                muerto rumano con mancuernas (3×10), zancadas alternas (3×10), elevaciones de talones
+                                (3×15).</li>
+                            <li><strong>Día 3 – Cuerpo completo:</strong> Dominadas asistidas (3×8), plancha abdominal
+                                (3×30s), remo con banda elástica (3×12), puente de glúteos (3×15).</li>
+                            <li><strong>Día 4 – Movilidad y core:</strong> Yoga suave o pilates 30 min + ejercicios de
+                                core (crunch abdominal 3×15, plancha lateral 3×20s por lado).</li>
+                        </ul>
+                        <p><strong>Cardio:</strong> Solo 10-15 min de caminata suave como calentamiento. <strong>Clave:
+                            </strong> Aumentar progresivamente las cargas cada 2 semanas.</p>
+                    </div>
+                    <a href="https://www.youtube.com/results?search_query=rutina+fuerza+ganar+masa+muscular+principiantes" target="_blank" class="routine-video-link">
+                        <div class="video-icon">▶</div>
+                        <div class="video-text">Ver rutina demostrativa<small>Enlace a ejercicios de fuerza en YouTube</small></div>
+                    </a>
+                    <div class="citation-block">
+                        <strong>Fuente:</strong> American College of Sports Medicine (ACSM), National Strength and Conditioning Association (NSCA). Guías de entrenamiento de fuerza para ganancia de masa muscular.
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <h3> Peso normal (IMC 18.5 – 24.9)</h3>
+                    <p><strong>Objetivo:</strong> Mantener una composición corporal óptima, mejorar la resistencia
+                        cardiovascular y la fuerza funcional. La variedad es la clave para evitar el estancamiento.
+                    </p>
+                    <h4>Rutina semanal (5 días)</h4>
+                    <div class="meal-plan">
+                        <div class="routine-images">
+                            <div class="routine-img-item">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1KYI0U4P244Sd4Qmpqb4swyyjMOSHVrlI3Q&s" alt="trote">
+                                <span>Cardio y trote</span>
+                            </div>
+                            <div class="routine-img-item">
+                                <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=300&h=200&fit=crop" alt="fuerza superior">
+                                <span>Fuerza superior</span>
+                            </div>
+                            <div class="routine-img-item">
+                                <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=300&h=200&fit=crop" alt="HIIT">
+                                <span>HIIT y movilidad</span>
+                            </div>
+                            <div class="routine-img-item">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJdLGf-ulLrvB3d9GJDqVQ6NOPZ_RAbYlpYg&s" alt="actividad recreativa">
+                                <span>Ciclismo y recreo</span>
+                            </div>
+                        </div>
+                        <ul class="info-list">
+                            <li><strong>Lunes – Cardio + core:</strong> 30 min trote suave (60-70% FC máx.) + plancha
+                                lateral (3×30s), elevaciones de piernas (3×15).</li>
+                            <li><strong>Martes – Fuerza tren superior:</strong> Press banca (4×8), remo con barra (4×10),
+                                fondos en paralelas (3×10), curl martillo (3×12).</li>
+                            <li><strong>Miércoles – HIIT + movilidad:</strong> 20 min HIIT (30s intenso / 60s descanso) +
+                                estiramientos dinámicos de cuerpo completo.</li>
+                            <li><strong>Jueves – Fuerza tren inferior:</strong> Sentadilla con barra (4×8), peso muerto
+                                convencional (4×8), zancadas búlgaras (3×12), gemelos en máquina (3×15).</li>
+                            <li><strong>Viernes – Actividad recreativa:</strong> Bailoterapia, ciclismo, natación o
+                                deporte en equipo (45-60 min). El disfrute asegura la adherencia.</li>
+                        </ul>
+                    </div>
+                    <a href="https://www.youtube.com/results?search_query=rutina+ejercicio+completo+5+dias+semana+HIIT" target="_blank" class="routine-video-link">
+                        <div class="video-icon">▶</div>
+                        <div class="video-text">Ver rutina demostrativa<small>Enlace a ejercicios variados en YouTube</small></div>
+                    </a>
+                    <div class="citation-block">
+                        <strong>Fuente:</strong> Organización Mundial de la Salud (OMS), American Heart Association (AHA). Recomendaciones de 150-300 min/semana de actividad física moderada para mantenimiento.
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <h3> Sobrepeso (IMC 25 – 29.9)</h3>
+                    <p><strong>Objetivo:</strong> Reducir el porcentaje de grasa corporal priorizando actividades de bajo
+                        impacto articular. Las articulaciones de rodilla y cadera soportan hasta 4 veces el peso corporal
+                        al correr; por ello, se recomienda iniciar con ejercicios que minimicen el estrés mecánico.</p>
+                    <h4>Rutina semanal (4-5 días)</h4>
+                    <div class="meal-plan">
+                        <div class="routine-images">
+                            <div class="routine-img-item">
+                                <img src="https://images.unsplash.com/photo-1560090995-01632a28895b?w=300&h=200&fit=crop" alt="natación">
+                                <span>Ejercicio acuático</span>
+                            </div>
+                            <div class="routine-img-item">
+                                <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=300&h=200&fit=crop" alt="bandas elásticas">
+                                <span>Circuito de fuerza</span>
+                            </div>
+                            <div class="routine-img-item">
+                                <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=300&h=200&fit=crop" alt="caminata">
+                                <span>Caminata rápida</span>
+                            </div>
+                            <div class="routine-img-item">
+                                <img src="https://resources.claroshop.com/medios-plazavip/t1/1741626863GaleriadeBicicletaestacionariaTURISMO01jpg" alt="bicicleta">
+                                <span>Bicicleta indoor</span>
+                            </div>
+                        </div>
+                        <ul class="info-list">
+                            <li><strong>Día 1 – Acuático:</strong> Natación estilo libre o espalda 40 min. El agua reduce
+                                el impacto en un 90%.</li>
+                            <li><strong>Día 2 – Circuito de fuerza:</strong> Sentadillas asistidas (3×15), press de
+                                hombros con mancuernas (3×12), remo con banda (3×15), puente de glúteos (3×15).</li>
+                            <li><strong>Día 3 – Caminata:</strong> Caminata rápida 45 min (5.5-6.5 km/h) en terreno
+                                llano. Usar calzado adecuado con buena amortiguación.</li>
+                            <li><strong>Día 4 – Flexibilidad:</strong> Pilates o yoga restaurativo 50 min. Mejora la
+                                postura y alivia tensiones musculares.</li>
+                            <li><strong>Día 5 – Bicicleta:</strong> Bicicleta estática o elíptica 40-50 min con
+                                resistencia moderada. Excelente para quemar calorías sin castigar las articulaciones.</li>
+                        </ul>
+                        <p><strong>Recomendación:</strong> Usar un monitor de frecuencia cardíaca y mantenerla entre 120-140
+                            lpm para maximizar la quema de grasa.</p>
+                    </div>
+                    <a href="https://www.youtube.com/results?search_query=ejercicios+bajo+impacto+sobrepeso+acuaticos+perder+grasa" target="_blank" class="routine-video-link">
+                        <div class="video-icon">▶</div>
+                        <div class="video-text">Ver rutina demostrativa<small>Enlace a ejercicios de bajo impacto en YouTube</small></div>
+                    </a>
+                    <div class="citation-block">
+                        <strong>Fuente:</strong> American College of Sports Medicine (ACSM), Arthritis Foundation. Guías de ejercicio de bajo impacto para personas con sobrepeso.
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <h3> Obesidad (IMC ≥ 30)</h3>
+                    <p><strong>Objetivo:</strong> Pérdida de peso segura y progresiva, protegiendo las articulaciones y el
+                        sistema cardiovascular. La progresión gradual es fundamental: forzar el cuerpo puede provocar
+                        lesiones y abandono del programa.</p>
+                    <h4>Rutina progresiva (3-4 días al inicio)</h4>
+                    <div class="meal-plan">
+                        <div class="routine-images">
+                            <div class="routine-img-item">
+                                <img src="https://institutodyn.com/wp-content/uploads/aquagym-ejercicios.jpg" alt="aquagym">
+                                <span>Aquagym suave</span>
+                            </div>
+                            <div class="routine-img-item">
+                                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300&h=200&fit=crop" alt="bandas elásticas">
+                                <span>Fortalecimiento suave</span>
+                            </div>
+                            <div class="routine-img-item">
+                                <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=300&h=200&fit=crop" alt="caminata controlada">
+                                <span>Caminata controlada</span>
+                            </div>
+                            <div class="routine-img-item">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMXAVxhoVkgbUyJ1d0aa7wCDQgvYcS1E92iQ&s" alt="bicicleta reclinada">
+                                <span>Bicicleta reclinada</span>
+                            </div>
+                        </div>
+                        <ul class="info-list">
+                            <li><strong>Día 1 – Acuático:</strong> Aquagym o natación suave 30-35 min. El entorno acuático
+                                es el más seguro para comenzar. La flotación reduce el peso efectivo sobre las
+                                articulaciones hasta en un 80%.</li>
+                            <li><strong>Día 2 – Fortalecimiento suave:</strong> Elevaciones de piernas tumbado (3×10),
+                                flexiones contra la pared (3×12), trabajo con bandas elásticas de baja resistencia (3×15),
+                                sentadilla asistida con silla (3×10).</li>
+                            <li><strong>Día 3 – Caminata controlada:</strong> 15-20 min a ritmo cómodo. Aumentar 2-3 min
+                                cada semana. Medir la distancia recorrida para motivarse con el progreso.</li>
+                            <li><strong>Día 4 – Bicicleta reclinada:</strong> 20-25 min con resistencia baja. La posición
+                                reclinada protege la zona lumbar y distribuye mejor el peso corporal.</li>
+                        </ul>
+                        <p><strong>Precaución:</strong> Siempre bajo supervisión médica. No forzar el dolor. Realizar
+                            chequeos periódicos de presión arterial y glucosa. La pérdida de peso recomendada es de
+                            0.5-1 kg por semana para evitar el efecto rebote.</p>
+                    </div>
+                    <a href="https://www.youtube.com/results?search_query=ejercicios+obesidad+principiantes+bajo+impacto+acuatico" target="_blank" class="routine-video-link">
+                        <div class="video-icon">▶</div>
+                        <div class="video-text">Ver rutina demostrativa<small>Enlace a ejercicios para principiantes en YouTube</small></div>
+                    </a>
+                    <div class="citation-block">
+                        <strong>Fuente:</strong> Organización Mundial de la Salud (OMS), American Council on Exercise (ACE). Protocolos de actividad física progresiva para personas con obesidad.
+                    </div>
+                </div>
+
+                <div class="tip-list">
+                    <span class="badge">Consejo de seguridad</span> Realiza siempre un calentamiento de 5-10 minutos antes
+                    de cada sesión y estiramientos al finalizar. Escucha a tu cuerpo: el dolor agudo es una señal de
+                    alarma, no de progreso. Mantente hidratado antes, durante y después del ejercicio.
+                </div>
+            </div>
+        </div>
+
+        <!-- ━━━━━━━━━━━ DIETAS ━━━━━━━━━━━ -->
+        <div id="dietas" class="tab-page">
+            <div class="content-block">
+                <h2>Planes de alimentacion por categoria de IMC</h2>
+                <p>Recomendaciones dietéticas personalizadas para cada rango de peso, basadas en las guías alimentarias
+                    de la OMS, la Asociación Americana del Corazón (AHA) y la Escuela de Salud Pública de Harvard. Cada
+                    plan considera las necesidades calóricas y de macronutrientes específicas para cada condición.</p>
+
+                <!-- Infographic: Macronutrient Overview -->
+                <div class="infographic-box">
+                    <h3>Distribucion recomendada de macronutrientes</h3>
+                    <div class="macro-bar-wrap">
+                        <span class="macro-label">Carbohidratos</span>
+                        <div class="macro-bar"><div class="macro-fill carbs" style="width:50%">50%</div></div>
+                    </div>
+                    <div class="macro-bar-wrap">
+                        <span class="macro-label">Proteínas</span>
+                        <div class="macro-bar"><div class="macro-fill" style="width:25%">25%</div></div>
+                    </div>
+                    <div class="macro-bar-wrap">
+                        <span class="macro-label">Grasas saludables</span>
+                        <div class="macro-bar"><div class="macro-fill fats" style="width:25%">25%</div></div>
+                    </div>
+                    <p style="margin-top:1rem; font-size:0.9rem;"><span class="badge-outline">Fuente</span> Guías
+                        alimentarias basadas en evidencia (Harvard T.H. Chan School of Public Health, OMS 2023).
+                        Los porcentajes pueden ajustarse según objetivos individuales y supervisión profesional.</p>
+                </div>
+
+                <div class="diet-img-row">
+                    <div class="diet-img">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=200&h=140&fit=crop" alt="ensalada">
+                        <p>Verduras frescas</p>
+                    </div>
+                    <div class="diet-img">
+                        <img src="https://cncsalud.com/wp-content/uploads/2022/07/Proteinas.webp" alt="proteína">
+                        <p>Proteínas magras</p>
+                    </div>
+                    <div class="diet-img">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxGSU4XRiv_ck49tMVqxEsV7mPQQEzQKLpPQ&s" alt="frutas">
+                        <p>Frutas y fibra</p>
+                    </div>
+                    <div class="diet-img">
+                        <img src="https://hips.hearstapps.com/hmg-prod/images/high-angle-view-of-raw-food-on-table-romania-royalty-free-image-1728979742.jpg?crop=0.669xw:1.00xh;0.166xw,0&resize=1200:*" alt="grasas saludables">
+                        <p>Grasas saludables</p>
+                    </div>
+                </div>
+
+                <!-- Bajo peso -->
+                <div class="info-card">
+                    <h3>Dieta para bajo peso (IMC &lt; 18.5)</h3>
+                    <p><strong>Objetivo:</strong> Aumento de peso saludable priorizando la ganancia de masa muscular sin
+                        acumulación excesiva de grasa. Dieta hipercalórica con alta densidad nutricional. Las personas
+                        con bajo peso suelen tener metabolismos acelerados; se recomienda comer cada 3-4 horas.</p>
+                    <h4>Ejemplo de menú diario (aprox. 2500-2800 kcal)</h4>
+                    <div class="meal-plan">
+                        <div class="meal-images">
+                            <div class="meal-img-item">
+                                <img src="https://www.bancodealimentoschicago.org/wp-content/uploads/2023/08/oatmeal-900x600-1.jpg" alt="desayuno">
+                                <span>Desayuno</span>
+                            </div>
+                            <div class="meal-img-item">
+                                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=140&h=70&fit=crop" alt="media manana">
+                                <span>Media manana</span>
+                            </div>
+                            <div class="meal-img-item">
+                                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=140&h=70&fit=crop" alt="almuerzo">
+                                <span>Almuerzo</span>
+                            </div>
+                            <div class="meal-img-item">
+                                <img src="https://www.divinacocina.es/wp-content/uploads/2025/08/batidos-de-proteinas-caseros-cacahuete-platano.jpg" alt="merienda">
+                                <span>Merienda</span>
+                            </div>
+                            <div class="meal-img-item">
+                                <img src="https://www.paulinacocina.net/wp-content/uploads/2022/07/receta-de-salmon-a-la-plancha-con-salsa-agridulce.jpg" alt="cena">
+                                <span>Cena</span>
+                            </div>
+                            <div class="meal-img-item">
+                                <img src="https://lossaboresdemexico.com/wp-content/uploads/2021/07/Queso-de-Almendras-2.jpg" alt="antes de dormir">
+                                <span>Antes dormir</span>
+                            </div>
+                        </div>
+                        <ul class="info-list">
+                            <li><strong>Desayuno (7:30):</strong> Avena cocida con leche entera, 2 cucharadas de crema de
+                                maní, 1 plátano maduro en rodajas, nueces picadas y un toque de canela.</li>
+                            <li><strong>Media mañana (10:30):</strong> Yogur griego natural entero con granola casera,
+                                miel de abeja pura y arándanos frescos.</li>
+                            <li><strong>Almuerzo (13:30):</strong> 150 g de pollo a la plancha con hierbas, 1 taza de
+                                arroz integral, medio aguacate, ensalada de espinacas baby con aceite de oliva virgen
+                                extra y semillas de girasol.</li>
+                            <li><strong>Merienda (17:00):</strong> Batido de proteína: leche entera, avena, 1 scoop de
+                                proteína en polvo, frutos rojos congelados y semillas de chía.</li>
+                            <li><strong>Cena (20:00):</strong> Salmón al horno con costra de hierbas, puré de papas
+                                criollas con mantequilla, brócoli al vapor y 1 rebanada de pan de masa madre.</li>
+                            <li><strong>Antes de dormir (22:00):</strong> Queso fresco batido con un puñado de almendras
+                                o nueces de la India.</li>
+                        </ul>
+                        <p><strong>Recomendaciones clave:</strong> Comer 5-6 veces al día en porciones generosas.
+                            Priorizar proteínas magras, carbohidratos complejos y grasas insaturadas. Evitar llenarse
+                            con ultraprocesados vacíos de nutrientes. Acompañar siempre con entrenamiento de fuerza.</p>
+                    </div>
+                    <div class="citation-block">
+                        <strong>Fuente:</strong> FAO/OMS, Academy of Nutrition and Dietetics (AND). Guías de alimentación hipercalórica para ganancia de peso saludable con alta densidad nutricional.
+                    </div>
+                </div>
+
+                <!-- Peso normal -->
+                <div class="info-card">
+                    <h3>Dieta para peso normal (IMC 18.5 -- 24.9)</h3>
+                    <p><strong>Objetivo:</strong> Mantener un peso saludable, prevenir enfermedades crónicas y promover la
+                        longevidad con una dieta mediterránea equilibrada, reconocida mundialmente por sus beneficios
+                        cardiovasculares y antiinflamatorios.</p>
+                    <h4>Ejemplo de menú diario (aprox. 2000-2200 kcal)</h4>
+                    <div class="meal-plan">
+                        <div class="meal-images">
+                            <div class="meal-img-item">
+                                <img src="https://www.justspices.es/media/recipe/Aguacate_Topping_Tostada_de_aguacate_y_queso_crema_con_tomate.jpg" alt="desayuno">
+                                <span>Desayuno</span>
+                            </div>
+                            <div class="meal-img-item">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8RIMHDAKC7qAiJjbIkQQHV0QS4dXWYsOxzQ&s" alt="media manana">
+                                <span>Media manana</span>
+                            </div>
+                            <div class="meal-img-item">
+                                <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=140&h=70&fit=crop" alt="almuerzo">
+                                <span>Almuerzo</span>
+                            </div>
+                            <div class="meal-img-item">
+                                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=140&h=70&fit=crop" alt="merienda">
+                                <span>Merienda</span>
+                            </div>
+                            <div class="meal-img-item">
+                                <img src="https://blog.renaware.com/wp-content/uploads/2019/11/Roasted-Turkey-Breast-137.jpg" alt="cena">
+                                <span>Cena</span>
+                            </div>
+                            
+                        </div>
+                        <ul class="info-list">
+                            <li><strong>Desayuno:</strong> Tostada integral con aguacate y tomate en rodajas + 1 huevo
+                                pochado sobre la tostada, café o té sin azúcar. Aporte de fibra, proteína y grasas
+                                saludables.</li>
+                            <li><strong>Media mañana:</strong> 1 pieza de fruta de temporada (manzana o pera) + 10 nueces
+                                mixtas (almendras, nueces, avellanas).</li>
+                            <li><strong>Almuerzo:</strong> 120 g de lentejas estofadas con verduras (zanahoria, puerro,
+                                tomate), 1 filete de pescado blanco (merluza o tilapia) al vapor con limón, ensalada
+                                mixta de lechuga, tomate y pepino.</li>
+                            <li><strong>Merienda:</strong> Yogur natural sin azúcar con semillas de linaza molida y
+                                fresas frescas en trozos. Añadir una cucharadita de miel si se desea.</li>
+                            <li><strong>Cena:</strong> Pechuga de pavo a la plancha (120 g) con quinoa tricolor y
+                                espárragos trigueros asados al horno con ajo y aceite de oliva.</li>
+                        </ul>
+                        <p><strong>Recomendaciones:</strong> Controlar porciones sin obsesionarse. Priorizar alimentos de
+                            origen vegetal (frutas, verduras, legumbres, cereales integrales). Beber entre 1.5-2 litros
+                            de agua. Limitar azúcares añadidos y ultraprocesados a ocasiones especiales.</p>
+                    </div>
+                    <div class="citation-block">
+                        <strong>Fuente:</strong> Pirámide de la Dieta Mediterránea (reconocida por UNESCO como Patrimonio Cultural Inmaterial), Harvard T.H. Chan School of Public Health. Guías de alimentación saludable para mantenimiento.
+                    </div>
+                </div>
+
+                <!-- Sobrepeso -->
+                <div class="info-card">
+                    <h3>Dieta para sobrepeso (IMC 25 - 29.9)</h3>
+                    <p><strong>Objetivo:</strong> Reducción gradual de peso (0.5-1 kg/semana). Dieta hipocalórica
+                        moderada con alta densidad nutricional para evitar deficiencias. La clave es el déficit calórico
+                        sin pasar hambre: alimentos ricos en fibra y agua que producen saciedad.</p>
+                    <h4>Ejemplo de menú diario (aprox. 1600-1800 kcal)</h4>
+                    <div class="meal-plan">
+                        <div class="meal-images">
+                            <div class="meal-img-item">
+                                <img src="https://cdn7.kiwilimon.com/recetaimagen/440/640x640/2700.jpg.webp" alt="desayuno">
+                                <span>Desayuno</span>
+                            </div>
+                            <div class="meal-img-item">
+                                <img src="https://www.turronesydulces.com/blog/wp-content/uploads/2020/07/valornutricionalalmendra.jpg" alt="media manana">
+                                <span>Media manana</span>
+                            </div>
+                            <div class="meal-img-item">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXc7Ud0MZOlBVUC4ceTTVC-IehjxDkQl8cig&s" alt="almuerzo">
+                                <span>Almuerzo</span>
+                            </div>
+                            <div class="meal-img-item">
+                                <img src="https://www.herbalife.com/dmassets/regional-reusable-assets/workflow/amer/mx/wellness-resources/batido-frutos-rojos-y-proteina23.png" alt="merienda">
+                                <span>Merienda</span>
+                            </div>
+                            <div class="meal-img-item">
+                                <img src="https://www.recetasderechupete.com/wp-content/uploads/2022/11/Receta_pure_de_calabaza-1200x779.jpg" alt="cena">
+                                <span>Cena</span>
+                            </div>
+                        
+                        </div>
+                        <ul class="info-list">
+                            <li><strong>Desayuno:</strong> 2 claras de huevo revueltas con espinacas baby y un toque de
+                                cúrcuma, 1 rebanada de pan integral de centeno, 1 kiwi en rodajas.</li>
+                            <li><strong>Media mañana:</strong> 1 puñado de almendras naturales (10-12 unidades, sin sal).
+                                Las almendras ayudan a controlar el apetito por su contenido en fibra y grasas
+                                saludables.</li>
+                            <li><strong>Almuerzo:</strong> 150 g de pechuga de pollo al horno con pimentón y romero, 1
+                                taza generosa de brócoli y coliflor al vapor, ½ taza de quinoa cocida.</li>
+                            <li><strong>Merienda:</strong> Batido de proteína vegetal mezclado con agua o leche desnatada
+                                + canela de Ceylán (ayuda a regular la glucemia).</li>
+                            <li><strong>Cena:</strong> Crema de calabaza y zanahoria (sin nata, espesada con la misma
+                                verdura), 1 lata de atún al natural escurrido con ensalada fresca de lechuga, tomate
+                                cherry y pepino.</li>
+                        </ul>
+                        <p><strong>Recomendaciones:</strong> Eliminar bebidas azucaradas y zumos industriales (son la
+                            principal fuente de azúcar oculta). Reducir harinas refinadas. Aumentar la ingesta de fibra
+                            (verduras, legumbres, frutas enteras). Realizar ejercicio moderado diario. Consultar a un
+                            nutricionista para ajustar el plan.</p>
+                    </div>
+                    <div class="citation-block">
+                        <strong>Fuente:</strong> American Heart Association (AHA), Organización Mundial de la Salud (OMS). Guías de dieta hipocalórica moderada con déficit de 500-750 kcal/día para pérdida gradual de peso.
+                    </div>
+                </div>
+
+                <!-- Obesidad -->
+                <div class="info-card">
+                    <h3>Dieta para obesidad (IMC 30 o mayor)</h3>
+                    <p><strong>Objetivo:</strong> Pérdida de peso segura, sostenible y supervisada. Mejorar marcadores
+                        metabólicos (glucosa, perfil lipídico, presión arterial). Dieta estructurada con déficit
+                        calórico controlado, diseñada para preservar la masa muscular mientras se reduce la grasa
+                        corporal.
+                    </p>
+                    <h4>Ejemplo de menú diario (aprox. 1400-1600 kcal)</h4>
+                    <div class="meal-plan">
+                        <div class="meal-images">
+                            <div class="meal-img-item">
+                                <img src="https://i.blogs.es/c2e52f/tazon-granola-avena-yogur-mora-fresca-fresas-kiwi-menta-nueces-tablero-roca-negra-desayuno-saludable-copie-espacio-concepto-menu-desayuno-saludable_1150-45641/500_333.jpeg" alt="desayuno">
+                                <span>Desayuno</span>
+                            </div>
+                            <div class="meal-img-item">
+                                <img src="https://as01.epimg.net/deporteyvida/imagenes/2017/06/13/portada/1497350755_046425_1497350931_noticia_normal_recorte1.jpg" alt="media manana">
+                                <span>Media manana</span>
+                            </div>
+                            <div class="meal-img-item">
+                                <img src="https://acuiculturadeespana.es/wp-content/uploads/2021/03/filete-de-pescado-blanco-cocinado.jpg" alt="almuerzo">
+                                <span>Almuerzo</span>
+                            </div>
+                            <div class="meal-img-item">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOfOYMWI5r8AhWxtAtzjaHuJrqympQwz2S-w&s" alt="merienda">
+                                <span>Merienda</span>
+                            </div>
+                            <div class="meal-img-item">
+                                <img src="https://recetas.encolombia.com/wp-content/uploads/2012/12/Sopa-de-Verduras-Recetas.jpg" alt="cena">
+                                <span>Cena</span>
+                            </div>
+                            
+                        </div>
+                        <ul class="info-list">
+                            <li><strong>Desayuno:</strong> 1 yogur griego desnatado sin azúcar con ½ taza de arándanos
+                                frescos o congelados y 1 cucharada de copos de avena integral.</li>
+                            <li><strong>Media mañana:</strong> 1 manzana verde con canela espolvoreada. La pectina de la
+                                manzana ayuda a prolongar la sensación de saciedad.</li>
+                            <li><strong>Almuerzo:</strong> 120 g de pescado blanco (merluza, lenguado o tilapia) al vapor
+                                con eneldo, 1 taza de verduras asadas al horno (berenjena, calabacín, pimiento rojo,
+                                cebolla) con 1 cucharadita de aceite de oliva, ½ taza de garbanzos cocidos.</li>
+                            <li><strong>Merienda:</strong> Infusión de té verde natural (acelera ligeramente el
+                                metabolismo por su contenido en catequinas) + 3 nueces pecanas.</li>
+                            <li><strong>Cena:</strong> Sopa depurativa de verduras (apio, puerro, calabacín, acelga – sin
+                                patata) + 2 claras de huevo revueltas con champiñones laminados y perejil fresco.</li>
+                        </ul>
+                        <p><strong>Recomendaciones:</strong> Es fundamental la supervisión de un médico y un
+                            nutricionista. Evitar totalmente ultraprocesados, azúcares añadidos, harinas refinadas y
+                            aceites hidrogenados. Realizar actividad física acuática o de bajo impacto de forma
+                            progresiva. Perder peso lentamente (0.5 kg/semana) para evitar el efecto rebote y permitir que
+                            la piel se adapte. Celebrar los logros no relacionados con la báscula: más energía, mejor
+                            sueño, ropa más holgada.</p>
+                    </div>
+                    <div class="citation-block">
+                        <strong>Fuente:</strong> The Lancet Commission on Obesity, Asociación Americana de Diabetes (ADA). Protocolos de dieta estructurada con déficit calórico controlado para pérdida de peso segura y sostenible.
+                    </div>
+                </div>
+
+                <div class="tip-list">
+                    <span class="badge">Importante</span> Estas dietas son ejemplos educativos con fines informativos.
+                    Cada persona tiene necesidades metabólicas únicas, condiciones médicas particulares y posibles
+                    alergias. Se recomienda siempre acudir a un profesional de la salud o nutrición para un plan
+                    personalizado y seguro.
+                </div>
+            </div>
+        </div>
+
+        <!-- ━━━━━━━━━━━ CALCULADORA IMC ━━━━━━━━━━━ -->
+        <div id="imc" class="tab-page">
+            <div class="content-block">
+                <h2>Calculadora de Indice de Masa Corporal (IMC)</h2>
+                <p>El IMC es una herramienta de cribado reconocida internacionalmente que relaciona el peso y la altura
+                    para estimar la grasa corporal. Aunque no mide directamente la grasa, es un indicador útil para
+                    identificar riesgos potenciales para la salud en la población general.</p>
+                <p>Ingresa tu altura y peso para conocer tu IMC y la categoría correspondiente. Luego consulta las
+                    secciones de Actividades físicas y Dietas para obtener recomendaciones específicas adaptadas a tu
+                    resultado.</p>
+
+                <!-- IMC Reference Table -->
+                <div class="infographic-box">
+                    <h3>Clasificacion internacional del IMC (OMS)</h3>
+                    <table class="imc-table">
+                        <thead>
+                            <tr><th>IMC (kg/m²)</th><th>Clasificación</th><th>Riesgo para la salud</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>&lt; 18.5</td>
+                                <td><span class="badge-outline">Bajo peso</span></td>
+                                <td>Riesgo de deficiencias nutricionales, osteoporosis, fatiga crónica</td>
+                            </tr>
+                            <tr>
+                                <td>18.5 – 24.9</td>
+                                <td><span style="background:var(--color-success); color:white; padding:2px 12px; border-radius:20px; font-size:0.8rem;">Peso normal</span></td>
+                                <td>Riesgo bajo. Rango asociado con la menor mortalidad general</td>
+                            </tr>
+                            <tr>
+                                <td>25.0 – 29.9</td>
+                                <td><span style="background:var(--color-warning); color:white; padding:2px 12px; border-radius:20px; font-size:0.8rem;">Sobrepeso</span></td>
+                                <td>Riesgo moderado de hipertensión, diabetes tipo 2, dislipidemia</td>
+                            </tr>
+                            <tr>
+                                <td>≥ 30.0</td>
+                                <td><span style="background:var(--color-danger); color:white; padding:2px 12px; border-radius:20px; font-size:0.8rem;">Obesidad</span></td>
+                                <td>Riesgo alto de enfermedad cardiovascular, apnea del sueño, osteoartritis</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Calculator -->
+                <div class="imc-calculator">
+                    <h3 style="color:var(--text-heading); margin-top:0;">Calcula tu IMC ahora</h3>
+                    <div class="imc-input-group">
+                        <div class="imc-field"><label>Altura (cm)</label><input type="number" id="alturaImc"
+                                placeholder="Ej: 165" min="1"></div>
+                        <div class="imc-field"><label>Peso (kg)</label><input type="number" id="pesoImc"
+                                placeholder="Ej: 68.5" step="0.1" min="0.1"></div>
+                    </div>
+                    <div>
+                        <button class="btn-imc" id="calcularImcBtn">Calcular IMC</button>
+                        <button class="btn-imc btn-reset" id="resetImcBtn">Limpiar</button>
+                    </div>
+                    <div id="imcResultadoDisplay" class="imc-resultado" style="display: none;">
+                        <div style="font-weight:bold; color:var(--text-heading-alt);">Tu Índice de Masa Corporal es:</div>
+                        <div class="imc-valor" id="imcValorNum">--</div>
+                        <div class="imc-labels">
+                            <span>Bajo peso</span><span>Normal</span><span>Sobrepeso</span><span>Obesidad</span>
+                        </div>
+                        <div class="imc-gauge">
+                            <div class="imc-gauge-marker" id="imcGaugeMarker" style="left:50%"></div>
+                        </div>
+                        <div class="imc-clasificacion" id="imcClasificacion"
+                            style="font-size:1.3rem; font-weight:bold; margin-top:0.6rem;"></div>
+                        <div id="imcRecomendacion" style="margin-top:0.8rem; font-size:0.9rem; color:var(--text-muted);"></div>
+                    </div>
+                    <div class="tip-list" style="margin-top:1rem;">
+                        <span class="badge">Consejo</span> Según tu resultado, consulta las rutinas personalizadas en
+                        <strong>"Actividades físicas"</strong> y los planes alimenticios detallados en
+                        <strong>"Dietas"</strong>. Recuerda que el IMC es una guía general; para una evaluación completa,
+                        un profesional puede complementar con medición de perímetro abdominal, porcentaje de grasa y
+                        análisis de sangre.
+                    </div>
+                </div>
+
+                <!-- Additional BMI information -->
+                <div class="infographic-box" style="margin-top:1.5rem;">
+                    <h3>Limitaciones y complementos del IMC</h3>
+                    <p>El IMC es una herramienta de cribado poblacional, no un diagnóstico individual. No distingue entre
+                        masa muscular y masa grasa, por lo que un atleta musculoso podría clasificarse erróneamente con
+                        sobrepeso. Tampoco refleja la distribución de la grasa corporal. Para una evaluación más precisa,
+                        se recomienda complementar con:</p>
+                    <div class="info-row" style="justify-content:center; margin:1rem 0;">
+                        <div class="info-circle">C<small>Cintura</small></div>
+                        <span style="margin:0 0.8rem;">+</span>
+                        <div class="info-circle">%G<small>% Grasa</small></div>
+                        <span style="margin:0 0.8rem;">+</span>
+                        <div class="info-circle">A<small>Analitica</small></div>
+                        <span style="margin:0 0.8rem;">=</span>
+                        <div class="info-circle" style="background:linear-gradient(140deg,var(--primary),var(--primary-light));">OK<small>Completo</small></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ═══════════ CONCLUSION ═══════════ -->
+        <div id="conclusion-section" class="conclusion-section" style="display:block;">
+            <h2>Conclusion: Tu camino hacia una vida saludable</h2>
+            <p>La salud no es un destino, es un camino que se recorre día a día con decisiones conscientes. A lo largo
+                de esta guía hemos explorado los tres pilares fundamentales del bienestar: la <strong>actividad
+                física</strong> adaptada a cada condición, una <strong>alimentación equilibrada</strong> basada en
+                alimentos reales, y el <strong>autoconocimiento</strong> mediante herramientas como el IMC. La
+                combinación de estos elementos, aplicada con constancia y paciencia, produce transformaciones profundas
+                y duraderas en la calidad de vida.</p>
+            <p>Recuerda que cada cuerpo es único y que los procesos de cambio requieren tiempo. No busques la perfección,
+                busca el progreso. Las pequeñas victorias diarias —elegir las escaleras en vez del ascensor, añadir una
+                verdura más al plato, beber agua en vez de refresco— son las que construyen hábitos sólidos que perduran
+                toda la vida.</p>
+
+            <h3>Claves para el exito a largo plazo</h3>
+            <div class="conclusion-grid">
+                <div class="conclusion-card">
+                    <div class="conclusion-icon">1</div>
+                    <h4>Establece metas realistas</h4>
+                    <p>Define objetivos pequenos y medibles. Celebrar cada logro, por minimo que parezca, mantiene la
+                        motivacion alta y refuerza el compromiso.</p>
+                </div>
+                <div class="conclusion-card">
+                    <div class="conclusion-icon">2</div>
+                    <h4>Busca apoyo profesional</h4>
+                    <p>Nutricionistas, entrenadores y medicos son aliados en tu proceso. Un plan personalizado multiplica
+                        las probabilidades de exito y minimiza los riesgos.</p>
+                </div>
+                <div class="conclusion-card">
+                    <div class="conclusion-icon">3</div>
+                    <h4>La constancia vence al talento</h4>
+                    <p>No necesitas ser perfecto. La adherencia a largo plazo importa mas que la intensidad puntual. Un
+                        habito mantenido 30 dias empieza a automatizarse.</p>
+                </div>
+                <div class="conclusion-card">
+                    <div class="conclusion-icon">4</div>
+                    <h4>Cuida tambien tu mente</h4>
+                    <p>El estres cronico, la ansiedad y la falta de sueno sabotean cualquier plan de salud. Incorpora
+                        momentos de descanso, meditacion o simplemente desconexion digital.</p>
+                </div>
+            </div>
+
+            <div style="text-align:center; margin-top:1.5rem; padding:1rem; background:rgba(255,255,255,0.08); border-radius:20px;">
+                <p style="font-size:1.1rem; font-weight:bold; color:var(--text-inverse-soft);">«Cuida tu cuerpo. Es el único lugar que tienes para vivir.»</p>
+                <p style="font-size:0.9rem; color:var(--accent-soft);">— Jim Rohn</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ═══════════ FOOTER ═══════════ -->
+    <footer class="footer">
+        <div style="display:flex; align-items:center; justify-content:center; gap:0.6rem; margin-bottom:0.8rem;">
+            
+            <span style="font-size:1.1rem; font-weight:bold;">Halcón Saludable</span>
+        </div>
+        <p>© 2025 · CBT Steve Jobs · Información con respaldo científico actualizado</p>
+        <p>Fuentes: Organización Mundial de la Salud (OMS), American College of Sports Medicine (ACSM),
+            Harvard T.H. Chan School of Public Health, American Heart Association (AHA),
+            Guías Alimentarias para la Población, The Lancet Commission on Obesity.</p>
+        <p class="footer-links">Proyecto educativo · Promoviendo hábitos saludables en la comunidad escolar</p>
+    </footer>
+
+    <script src="./main.js"></script>
+</body>
+
+</html>
