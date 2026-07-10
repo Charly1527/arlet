@@ -30,7 +30,7 @@
                 if (btn.getAttribute('data-tab') === tabId) btn.classList.add('active');
             });
             const titles = {
-                inicio: ['Halcón Saludable', 'Comprende la importancia de los hábitos saludables, calcula tu IMC y encuentra rutinas de ejercicio y dietas adaptadas a tu condición.'],
+                inicio: ['León Saludable', 'Comprende la importancia de los hábitos saludables, calcula tu IMC y encuentra rutinas de ejercicio y dietas adaptadas a tu condición.'],
                 actividad: ['Rutinas de Actividad Física', 'Planes detallados para bajo peso, peso normal, sobrepeso y obesidad. Encuentra la rutina ideal para ti con ejercicios seguros y progresivos.'],
                 dietas: ['Planes de Alimentación por IMC', 'Dietas personalizadas para ganar peso, mantenerlo o reducirlo, con menús ejemplificativos, tablas nutricionales y consejos prácticos.'],
                 imc: ['Calculadora de IMC', 'Conoce tu índice de masa corporal, consulta la tabla de clasificación de la OMS y descubre qué rutina de actividad física y dieta se recomiendan para ti.']
